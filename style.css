@@ -1,0 +1,37 @@
+.container{
+    background-color:lightblue;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+form .display{
+display: flex;
+justify-content: flex-end;
+margin: 30px 0;
+}
+form .display input{
+    text-align: right;
+    flex: 2;
+    font-size: 50px;
+    box-shadow: none!important;
+}
+.calculator{
+    background-color: black;
+    padding: 20px;
+    border-radius: 10px;
+}
+.calculator form input{
+    border: 0px;
+    outline: 0px;
+    height: 70px;
+    width: 70px;
+    background: transparent;
+    box-shadow: -10px -10px 15px;
+    color:lightskyblue;
+    font-size: medium;
+    cursor: pointer;
+    margin: 10px;
+}
+ input[type="button"]:hover{
+    background-color: brown;
+ }
